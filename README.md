@@ -1,8 +1,8 @@
 # PhonePe-Pulse-Data-Analytics
 
-##PhonePe Pulse – Data Visualization and Exploration
+PhonePe Pulse – Data Visualization and Exploration
 
-###Project Overview
+Project Overview
 
 This project focuses on analyzing PhonePe digital payment data and presenting meaningful insights through an interactive Power BI dashboard.
 
